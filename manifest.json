@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Dyslexia Reader Helper",
+  "version": "2.0",
+  "description": "Dyslexia-friendly reading mode with customizable settings.",
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  
+  "permissions": ["storage", "activeTab" ,"scripting"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"],
+      "run_at": "document_end"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Dyslexia Helper</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      min-width: 260px;
+      padding: 12px;
+      font-size: 14px;
+    }
+    h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+    label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 6px 0;
+      font-size: 13px;
+      border: 1px solid #080808;
+      padding: 12px;
+      margin-bottom: 10px;
+      border-radius: 6px;
+      background: #cbf19e;
+}
+    input[type="range"] {
+      width: 140px;
+    }
+    select {
+      width: 140px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 6px 0;
+      border: 1px solid #deb6dc;
+      padding: 12px;
+      margin-bottom: 10px;
+      border-radius: 6px;
+      background: #f59090;
+}
+    button {
+      width: 100%;
+      padding: 1px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 13px;
+      background: lch(70.96% 35.6 269.32);
+    }
+  </style>
+</head>
+<body>
+  <h3>Dyslexia Mode</h3>
+
+  <label>
+    <span>Enable</span>
+    <input type="checkbox" id="enabled" />
+  </label>
+
+  <div class="row">
+    <span>Font size</span>
+    <input type="range" id="fontSize" min="14" max="24" step="1" />
+  </div>
+
+  <div class="row">
+    <span>Line spacing</span>
+    <input type="range" id="lineHeight" min="1.2" max="2.0" step="0.1" />
+  </div>
+
+  <div class="row">
+    <span>Letter spacing</span>
+    <input type="range" id="letterSpacing" min="0" max="0.15" step="0.01" />
+  </div>
+
+  <div class="row">
+    <span>Theme</span>
+    <select id="theme">
+      <option value="offwhite">Off-white</option>
+      <option value="cream">Cream</option>
+      <option value="dark">Dark</option>
+    </select>
+  </div>
+  <div class="row">
+    <span>Font family</span>
+    <select id="fontSelect">
+      <option value="dyslexie">Dyslexie</option>
+      <option value="open-sans">Open Sans</option>
+      <option value="arial">Arial</option>
+      <option value="helvetica">Helvetica</option>
+      <option value="comic-sans">Comic Sans</option>
+      <option value="verdana">Verdana</option>
+      <option value="century-gothic">Century Gothic</option>
+      <option value="tahoma">Tahoma</option>
+      <option value="calibri">Calibri</option>
+    </select>
+  </div>
+
+  <button id="applyBtn">Apply</button>
+  <button id="reset">Reset to defaults</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
